@@ -74,7 +74,7 @@ if __name__ == "__main__":
 | 命令                 | 源脚本                           | 描述                                       |
 | -------------------- | -------------------------------- | ------------------------------------------ |
 | `git-config`         | `src/git_configuration.py`       | 配置本地 Git 用户名和邮箱                  |
-| `git-create-repo`     | `src/git_create_repository.py`   | 在当前目录初始化新的 Git 仓库              |
+| `git-create-repo`     | `src/git_create_repository.py`  | 在当前目录初始化新的 Git 仓库              |
 | `git-pull-remote`    | `src/git_pull_remote.py`         | 从指定的远程分支拉取更改                   |
 | `git-push-remote`    | `src/git_push_remote.py`         | 将当前分支推送到指定的远程                 |
 | `ssh-proxy`          | `src/open_ssh_proxy.py`          | 打开 SSH 代理连接                          |
